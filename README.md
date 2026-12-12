@@ -10,10 +10,3 @@
 | --- | --- | --- |
 | [AI Agent 權限健檢清單](checklists/prompt-injection-check/) | 健檢清單 | 8 題自測你的 AI Agent 風險等級，附可複製防護提示詞 |
 | [Agent Permission Audit Skill](skills/agent-permission-audit/) | Skill | 給 Claude Code／Codex 用的權限檢查 skill |
-
-## 關於
-
-Softaverse 幫企業做客製化系統、網站、APP 和 AI 自動化。之前待過餐飲和旅遊科技，現在也持續在做餐飲相關的應用。
-
-官網：https://www.softaverse.com
-Threads：https://www.threads.com/@softaverse
